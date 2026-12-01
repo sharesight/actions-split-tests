@@ -51,7 +51,7 @@ runs:
         # .github/workflows/bump-split-tests.yaml checks weekly for a new
         # upstream release and opens a PR that updates both values together.
         SPLIT_TESTS_VERSION: v0.5.0
-        SPLIT_TESTS_SHA256: 0000000000000000000000000000000000000000000000000000000000000000
+        SPLIT_TESTS_SHA256: 6988628a956f065c9eced4bb77bcc0b5c111717c1d4748b701c03afabb8349dd
         GH_TOKEN: ${{ inputs.token }}
       run: |
         set -euo pipefail
