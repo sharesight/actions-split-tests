@@ -35,11 +35,13 @@ jobs:
       matrix:
         runner-index: ${{ fromjson(needs.runner-indexes.outputs.json) }}
     steps:
+      # Upstream runs its published @v1 here; the fork tests its own action.yml.
+      - uses: actions/checkout@v7
       - uses: actions/checkout@v7
         with:
           repository: eliotsykes/rspec-rails-examples
           path: examples/
-      - uses: scruplelesswizard/split-tests@v1
+      - uses: ./
         id: split-tests
         name: Split tests
         with:
