@@ -59,6 +59,7 @@ Timings must be per test **file**. If your runner writes one report per worker, 
 | `junit-path`   | Path to a JUnit XML report to use for test timings            | `string`  |          | `""`                |
 | `line-count`   | Use line count to estimate test duration                      | `bool`    |          | `false`             |
 | `working-directory` | Directory to run in, relative to `$GITHUB_WORKSPACE` (or absolute). `glob`, `exclude-glob` and `junit-path` are resolved relative to it, and `test-suite` paths are relative to it. Useful for monorepos | `string` |  | `""` (the workspace) |
+| `token`        | GitHub token used to download the `split_tests` release. Anonymous downloads from shared runner IPs fail intermittently; any token that can read public repositories works | `string` |  | `${{ github.token }}` |
 
 ### Outputs
 
